@@ -48,7 +48,7 @@ def main():
     ssh.load_system_host_keys()
     ssh.set_missing_host_key_policy(paramiko.RejectPolicy())
 
-    print("Verbinde mit Webserver ...")
+    print("Verbinde mit blub Webserver ...")
 
     try:
 
