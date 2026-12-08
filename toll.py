@@ -51,13 +51,14 @@ def main():
     print("Verbinde mit Webserver ...")
 
     try:
-
-        ssh.connect(
+        ssh_password = getpass.getpass("SSH-Passwort: ")
+       ssh.connect(
             hostname=SERVER,
             port=SSH_PORT,
             username=SSH_USER,
-            look_for_keys=True,
-            allow_agent=True,
+            password=ssh_password,
+            look_for_keys=False,
+            allow_agent=False,
             timeout=20
         )
 
